@@ -5,6 +5,9 @@ A modern, responsive personal portfolio website built for **Project 2**. This pr
 ## ✨ Preview
 ![Portfolio Screenshot](screenshot.png)
 
+## 🔗 Live Demo
+Check out the live site here: [https://hawi3075.github.io/bootcamp-proj2/](https://hawi3075.github.io/bootcamp-proj2/)
+
 ## 🎯 Project Goals
 The goal of this project was to create a professional web profile that is both visually attractive and technically sound, following modern design principles like high contrast and clear content separation.
 
