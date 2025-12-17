@@ -3,7 +3,7 @@
 A modern, responsive personal portfolio website built for **Project 2**. This project showcases a clean, card-based aesthetic using advanced CSS techniques like Flexbox and CSS Grid.
 
 ## ✨ Preview
-![Portfolio Screenshot](screenshot1.png)
+![Portfolio Screenshot](screenshot.png)
 
 ## 🎯 Project Goals
 The goal of this project was to create a professional web profile that is both visually attractive and technically sound, following modern design principles like high contrast and clear content separation.
